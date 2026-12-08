@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="426" viewBox="0 0 1200 426" role="img" aria-labelledby="title desc">
+  <title id="title">NLP analysis workflow</title>
+  <desc id="desc">Import text, prepare source segments, then score text pairs. Use those scores to inspect segments, group by position and content, and compare versions.</desc>
+  <rect x="1" y="1" width="1198" height="424" rx="23" fill="#F7F5F1" stroke="#D2C0DF" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#282332">
+    <text x="51" y="65" font-size="34" font-weight="700">NLP analysis workflow</text>
+    <text x="51" y="97" font-size="18" fill="#655076">One source and up to eight summary versions per run</text>
+    <g transform="translate(51,126)">
+      <rect width="350" height="114" rx="12" fill="#282332"/>
+      <text x="20" y="34" fill="#F7F5F1" font-size="22" font-weight="700">Import text</text>
+      <text x="20" y="65" fill="#E7DFEF" font-size="17">Paste or upload UTF-8 TXT</text>
+      <text x="20" y="90" fill="#E7DFEF" font-size="17">Source + summary versions</text>
+    </g>
+    <g transform="translate(425,126)">
+      <rect width="350" height="114" rx="12" fill="#282332"/>
+      <text x="20" y="34" fill="#F7F5F1" font-size="22" font-weight="700">Prepare source</text>
+      <text x="20" y="65" fill="#E7DFEF" font-size="17">Normalize and segment text</text>
+      <text x="20" y="90" fill="#E7DFEF" font-size="17">Compute word-weighted positions</text>
+    </g>
+    <g transform="translate(799,126)">
+      <rect width="350" height="114" rx="12" fill="#282332"/>
+      <text x="20" y="34" fill="#F7F5F1" font-size="22" font-weight="700">Score text pairs</text>
+      <text x="20" y="65" fill="#E7DFEF" font-size="17">Choose TF-IDF or local embeddings</text>
+      <text x="20" y="90" fill="#E7DFEF" font-size="17">Compute cosine similarity</text>
+    </g>
+    <path d="M405 181h15m-6-5 6 5-6 5M779 181h15m-6-5 6 5-6 5M974 240v46H226m0 0v24m374-24v24m374-24v24m-754-6 6 6 6-6m362 0 6 6 6-6m362 0 6 6 6-6" fill="none" stroke="#655076" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(51,319)">
+      <rect width="350" height="62" rx="12" fill="#E7DFEF"/>
+      <text x="175" y="38" text-anchor="middle" font-size="20" font-weight="700">Inspect segment scores</text>
+    </g>
+    <g transform="translate(425,319)">
+      <rect width="350" height="62" rx="12" fill="#E7DFEF"/>
+      <text x="175" y="38" text-anchor="middle" font-size="20" font-weight="700">Group by position and content</text>
+    </g>
+    <g transform="translate(799,319)">
+      <rect width="350" height="62" rx="12" fill="#E7DFEF"/>
+      <text x="175" y="38" text-anchor="middle" font-size="20" font-weight="700">Compare summary versions</text>
+    </g>
+  </g>
+</svg>

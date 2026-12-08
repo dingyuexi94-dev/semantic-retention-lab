@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="346" viewBox="0 0 1200 346" role="img" aria-labelledby="title desc">
+  <title id="title">Beyond the Summary</title>
+  <desc id="desc">Semantic Retention Lab. Abstract lines from a source page connect to lines in a shorter page.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#282332"/><stop offset="1" stop-color="#49384F"/></linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#B7A2CA" opacity=".24"/></pattern>
+  </defs>
+  <rect width="1200" height="346" rx="25" fill="url(#background)"/>
+  <rect x="754" y="30" width="400" height="286" rx="18" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="63" y="82" fill="#D9C9E5" font-size="16" font-weight="700" letter-spacing="3.5">SEMANTIC RETENTION LAB</text>
+    <text x="59" y="168" fill="#F7F5F1" font-size="69" font-weight="700" letter-spacing="-2.6">Beyond the Summary</text>
+    <text x="63" y="219" fill="#E7DFEF" font-size="24">Explore how summaries align with their source texts.</text>
+    <path d="M63 257H674" stroke="#B7A2CA" stroke-opacity=".55"/>
+    <text x="63" y="287" fill="#C8B5D6" font-size="17">Lexical overlap · Embedding similarity · Position and content profiles</text>
+  </g>
+  <g stroke-width="2">
+    <rect x="778" y="76" width="125" height="198" rx="13" fill="#352C41" stroke="#B7A2CA"/>
+    <rect x="1020" y="113" width="114" height="125" rx="13" fill="#554360" stroke="#D3C0DE"/>
+    <path d="M802 111h57m-57 20h76m-76 21h63m-63 21h72m-72 21h69m-69 21h77m-77 21h49" stroke="#B7A2CA" stroke-linecap="round"/>
+    <path d="M1043 150h66m-66 26h52m-52 26h65" stroke="#F7F5F1" stroke-linecap="round"/>
+    <path d="M903 131C952 131 974 150 1020 150M903 173H974Q993 173 1020 176M903 215C951 215 968 202 1020 202" fill="none" stroke="#C6B1D4" stroke-dasharray="3 6"/>
+    <circle cx="903" cy="131" r="3" fill="#F7F5F1"/><circle cx="903" cy="173" r="3" fill="#F7F5F1"/><circle cx="903" cy="215" r="3" fill="#F7F5F1"/>
+  </g>
+</svg>
